@@ -1,12 +1,8 @@
 **Conversor de Moedas — BRL para USD/EUR**
 
-
-
 Programa em Java que converte valores em Reais para Dólar e Euro
 
 com cotações atualizadas automaticamente em tempo real.
-
-
 
 **Tecnologias utilizadas**
 
@@ -17,16 +13,6 @@ com cotações atualizadas automaticamente em tempo real.
 \- \[Gson](https://github.com/google/gson) — para processar JSON
 
 \- \[ExchangeRate-API](https://www.exchangerate-api.com/) — cotações em tempo real
-
-
-
-**Como executar**
-
-1\. Clone o repositório
-
-2\. Adicione o `gson.jar` ao Build Path do projeto
-
-3\. Execute a classe `Conversor.java`
 
 
 
